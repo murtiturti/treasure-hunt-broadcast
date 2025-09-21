@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Treasure Hunt Broadcast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🚀 Ship Console</h1>
+      <div id="status">
+        <span id="stepStatus">Step: <strong id="stepNum">1</strong></span>
+        <button id="resetBtn" title="Reset progress">Reset</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="tokenGate" class="card">
+        <h2>Enter Access Code</h2>
+        <p class="hint">Ask your environment for the next code.</p>
+        <form id="tokenForm">
+          <input id="tokenInput" type="text" placeholder="ACCESS CODE" autocomplete="off" required />
+          <button type="submit">Unlock</button>
+        </form>
+        <p id="tokenMsg" class="muted"></p>
+      </section>
+
+      <section id="broadcast" class="card hidden">
+        <div id="feed"></div>
+        <div id="controls">
+          <button id="nextBtn" disabled>Next ▶</button>
+        </div>
+      </section>
+
+      <section id="instruction" class="card hidden">
+        <h2>Instruction</h2>
+        <div id="instructionText"></div>
+        <div class="actions">
+          <button id="copyInstructionBtn">Copy</button>
+          <button id="proceedBtn">Proceed ➜</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Tip: You can customize steps and messages in <code>messages.json</code>.</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

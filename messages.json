@@ -1,0 +1,134 @@
+{
+  "steps": [
+    {
+      "token": "NEW-MISSION",
+      "messages": [
+        {
+          "from": "Command Control",
+          "channel": "cmd",
+          "text": "Pilot 88. We have detected a strange signal from your current whereabouts. However, after careful examination it seems that this signal is only one part of a bigger message. \nOn top of that, the message seems to be spread around and Command Control cannot decrypt it without your help.\n\nWe're transmitting you the key we were able to come up with for the first signal. Since you're close to the source, you can use your ship's quantum computer to start the decryption.\n\nMake sure the fuel reserves are full or close to full. You should have enough fuel for a few days to be able to ensure encryption goes smoothly. Feel free to dock on a nearby planet and stock up on supplies if you're low.\n\nGood luck pilot, we believe in you!",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "Pilot 88. We have detected a strange signal from your current whereabouts. However, after careful examination it seems that this signal is only one part of a bigger message. \nOn top of that, the message seems to be spread around and Command Control cannot decrypt it without your help.\n\nWe're transmitting you the key we were able to come up with for the first signal. Since you're close to the source, you can use your ship's quantum computer to start the decryption.\n\nMake sure the fuel reserves are full or close to full. You should have enough fuel for a few days to be able to ensure encryption goes smoothly. Feel free to dock on a nearby planet and stock up on supplies if you're low.\n\nGood luck pilot, we believe in you!"
+    },
+    {
+      "token": "DECRYPT",
+      "messages": [
+        {
+          "from": "Eternal Pillar Terminal",
+          "channel": "ship",
+          "text": "Starting decryption...\n\na#3@lsk''??/=6871s\n\nCalculating possibilities....\n\n128472910238422912374 possible combinations found.\n\nWould you like me to start the quantum computing module?\n\nY/n?\n\nStarting quantum computing module...\n\nERROR: Unable to start QCM protocol. Ship fuel level low. Please load these ingredients:\n\n1. White-matter motor oil\n2. White-matter mush for softening of engine grains\n3. GR0-UND B33-F module\n4. Paper Piston Rolls (Long)\n5. Vitamin including ingredients for engine vitamin oil\n6. CH1-CK3N combustion module",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "Starting decryption...\n\na#3@lsk''??/=6871s\n\nCalculating possibilities....\n\n128472910238422912374 possible combinations found.\n\nWould you like me to start the quantum computing module?\n\nY/n?\n\nStarting quantum computing module...\n\nERROR: Unable to start QCM protocol. Ship fuel level low. Please load these ingredients:\n\n1. White-matter motor oil\n2. White-matter mush for softening of engine grains\n3. GR0-UND B33-F module\n4. Paper Piston Rolls (Long)\n5. Vitamin including ingredients for engine vitamin oil\n6. CH1-CK3N combustion module"
+    },
+    {
+      "token": "LOAD",
+      "messages": [
+        {
+          "from": "Eternal Pillar Terminal",
+          "channel": "ship",
+          "text": "Ingredients received. Starting QCM protocol...\nSignal decryption complete.\nUnwrapping package...\nThe package contains a signal pointer to Toronto Midtown.\n\nNew Message from Command Control:\n\nTime to embark Pilot! Take your Copilot Murti-4 with you. You know that Murti's are a little dumb so he might not be of much help but be sure to ask for his guidance if you're like really really stuck. Good luck!",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "Ingredients received. Starting QCM protocol...\nSignal decryption complete.\nUnwrapping package...\nThe package contains a signal pointer to Toronto Midtown.\n\nNew Message from Command Control:\n\nTime to embark Pilot! Take your Copilot Murti-4 with you. You know that Murti's are a little dumb so he might not be of much help but be sure to ask for his guidance if you're like really really stuck. Good luck!"
+    },
+    {
+      "token": "MIDTOWN",
+      "messages": [
+        {
+          "from": "Command Control",
+          "channel": "cmd",
+          "text": "Pilot! We're sending you a signal triangulation software. Pick 3 spots from your map and Murti-4 can operate to tell you if the signal is within bounds of the triangle. Of course, you'll have to be very close to the transmitter to be able to download the data, but the triangulation will help you stay within target.\n\nOur own decryption efforts have only yielded these cryptic sentences:\n\nMemories of past\nMeet the now forever and forever\nAt this garden\nWithin the garden",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "Pilot! We're sending you a signal triangulation software. Pick 3 spots from your map and Murti-4 can operate to tell you if the signal is within bounds of the triangle. Of course, you'll have to be very close to the transmitter to be able to download the data, but the triangulation will help you stay within target.\n\nOur own decryption efforts have only yielded these cryptic sentences:\n\nMemories of past\nMeet the now forever and forever\nAt this garden\nWithin the garden"
+    },
+    {
+      "token": "GARDEN OF REMEMBRANCE",
+      "messages": [
+        {
+          "from": "Eternal Pillar Terminal",
+          "channel": "ship",
+          "text": "Incoming message from Eternal Pillar Terminal OS:\n\nPilot 88. The second message revealed these information about the third transmitter:\n\nSouthwest of 2nd transmitter\n\nA spot high up\nHouse of terror\nonce every year",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "Incoming message from Eternal Pillar Terminal OS:\n\nPilot 88. The second message revealed these information about the third transmitter:\n\nSouthwest of 2nd transmitter\n\nA spot high up\nHouse of terror\nonce every year"
+    },
+    {
+      "token": "CASA LOMA FOUNTAIN",
+      "messages": [
+        {
+          "from": "Eternal Pillar Terminal",
+          "channel": "ship",
+          "text": "INCOMING MESSAGE FROM: Eternal Pillar Terminal OS\n\nPilot 88. I have received the data and decrypted the signal. It leads to yet another signal. This time I'm picking it up northwest of your location. Also this string of characters were decrypted:\n\nThere was an ape called Clair. \nClair was stuck between two types of wood. \nFor so long, was she cold",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "INCOMING MESSAGE FROM: Eternal Pillar Terminal OS\n\nPilot 88. I have received the data and decrypted the signal. It leads to yet another signal. This time I'm picking it up northwest of your location. Also this string of characters were decrypted:\n\nThere was an ape called Clair. \nClair was stuck between two types of wood. \nFor so long, was she cold"
+    },
+    {
+      "token": "BAR APE GELATO",
+      "messages": [
+        {
+          "from": "Eternal Pillar Terminal",
+          "channel": "ship",
+          "text": "INCOMING MESSAGE FROM: Eternal Pillar Terminal OS\n\nPilot. It seems that was the last signal transmitter. \n\nI was able to retrieve this: \n\nMdqh\n\nThe data suggests a shift of 3 was applied. Keep in mind that this does not include the last shift to the left.",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "INCOMING MESSAGE FROM: Eternal Pillar Terminal OS\n\nPilot. It seems that was the last signal transmitter. \n\nI was able to retrieve this: \n\nMdqh\n\nThe data suggests a shift of 3 was applied. Keep in mind that this does not include the last shift to the left."
+    },
+    {
+      "token": "OLD MILL",
+      "messages": [
+        {
+          "from": "Unknown",
+          "channel": "unk",
+          "text": "INCOMING MESSAGE FROM: UNKNOWN SOURCE\n\nYOU WILL FIND YOUR ANSWER\nUP THE STREAM\nWHERE THE GREAT MASTER\nHAS FOUND PEACE",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "INCOMING MESSAGE FROM: UNKNOWN SOURCE\n\nYOU WILL FIND YOUR ANSWER\nUP THE STREAM\nWHERE THE GREAT MASTER\nHAS FOUND PEACE"
+    },
+    {
+      "token": "JAMES",
+      "messages": [
+        {
+          "from": "Unknown",
+          "channel": "unk",
+          "text": "INCOMING MESSAGE FROM UNKNOWN:\n\nMIRRORING BROADCAST MESSAGE FROM: MURTI-4\n\nI love you because you make me come up with new ways of saying I love you.",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "INCOMING MESSAGE FROM UNKNOWN:\n\nMIRRORING BROADCAST MESSAGE FROM: MURTI-4\n\nI love you because you make me come up with new ways of saying I love you."
+    },
+    {
+      "token": "DECRYPTED",
+      "messages": [
+        {
+          "from": "Command Control",
+          "channel": "cmd",
+          "text": "INCOMING MESSAGE FROM: Command Control\n\nUghh... \n\nI told you the Murti's were dumb. Idiot forgot to enter recipient address and the message was rebounded from the galaxy next door. Anyway. Good job Pilot! Mystery solved!",
+          "speed": 22,
+          "pauseMs": 300
+        }
+      ],
+      "instruction": "INCOMING MESSAGE FROM: Command Control\n\nUghh... \n\nI told you the Murti's were dumb. Idiot forgot to enter recipient address and the message was rebounded from the galaxy next door. Anyway. Good job Pilot! Mystery solved!"
+    }
+  ]
+}

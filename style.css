@@ -1,0 +1,104 @@
+/* Minimal retro-broadcast aesthetic */
+:root{
+  --bg:#0a0f14;
+  --panel:#0f1620;
+  --ink:#d6f0ff;
+  --accent:#7cdcff;
+  --muted:#8aa8b6;
+  --cmd:#50fa7b;
+  --ship:#8be9fd;
+  --unk:#ff79c6;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+#app{
+  max-width: 780px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1rem;
+}
+h1{font-size:1.25rem;margin:0}
+#status{display:flex;gap:.5rem;align-items:center}
+#resetBtn{
+  background:transparent;border:1px solid var(--muted);color:var(--muted);
+  padding:.35rem .6rem;border-radius:6px;cursor:pointer
+}
+#resetBtn:hover{border-color:var(--accent);color:var(--accent)}
+
+.card{
+  background: var(--panel);
+  border: 1px solid #203040;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem 0;
+  position:relative;
+  overflow:hidden;
+}
+
+.hidden{display:none}
+
+#tokenGate .hint{color:var(--muted);margin-top:.2rem}
+#tokenForm{display:flex;gap:.5rem;margin-top:.5rem}
+#tokenInput{
+  flex:1;background:#0b141c;color:var(--ink);border:1px solid #2a3b4a;
+  padding:.6rem .75rem;border-radius:8px;text-transform:uppercase;
+}
+#tokenForm button{
+  background:var(--accent);border:none;color:#001018;
+  padding:.6rem .9rem;border-radius:8px;font-weight:700;cursor:pointer
+}
+#tokenMsg{margin:.5rem 0 0}
+
+#feed{
+  min-height: 220px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  position:relative;
+}
+#feed .line{margin:.2rem 0}
+.badge{
+  font-weight:700;
+  padding:.1rem .4rem;
+  border-radius:4px;
+  margin-right:.5rem;
+}
+.badge.cmd{color:var(--cmd);border:1px solid var(--cmd)}
+.badge.ship{color:var(--ship);border:1px solid var(--ship)}
+.badge.unk{color:var(--unk);border:1px solid var(--unk)}
+
+#controls{display:flex;justify-content:flex-end;margin-top:.5rem}
+#nextBtn, #proceedBtn, #copyInstructionBtn{
+  padding:.5rem .8rem;border-radius:8px;border:1px solid #2a3b4a;background:#0b141c;color:var(--ink);
+  cursor:pointer;
+}
+#nextBtn[disabled]{opacity:.5;cursor:not-allowed}
+
+#instructionText{
+  background:#0b141c;border:1px dashed #30485a;border-radius:8px;padding:.75rem;margin:.5rem 0;
+}
+.actions{display:flex;gap:.5rem;justify-content:flex-end}
+
+footer{margin-top:1rem;color:var(--muted);text-align:center;font-size:.85rem}
+
+/* subtle CRT scanlines */
+.card::after{
+  content:"";pointer-events:none;position:absolute;inset:0;
+  background: repeating-linear-gradient(
+    to bottom, rgba(255,255,255,0.03), rgba(255,255,255,0.03) 1px, transparent 1px, transparent 3px
+  );
+  mix-blend-mode: overlay;
+}
